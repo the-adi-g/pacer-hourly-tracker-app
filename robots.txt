@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://pacer.vercel.app/sitemap.xml
+Sitemap: https://pacer-hourly-tracker-app.vercel.app/sitemap.xml

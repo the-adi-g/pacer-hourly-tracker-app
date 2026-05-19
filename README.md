@@ -8,7 +8,7 @@
   <img src="https://developer.apple.com/assets/elements/badges/download-on-the-app-store.svg" alt="Download on the App Store" height="56">
 </a>
 
-[**pacer.vercel.app**](https://pacer.vercel.app) · [App Store](https://apps.apple.com/us/app/pacer-hourly-step-tracker/id6763723953) · $3.99 once · 2.4 MB · Apple Watch
+[**pacer-hourly-tracker-app.vercel.app**](https://pacer-hourly-tracker-app.vercel.app) · [App Store](https://apps.apple.com/us/app/pacer-hourly-step-tracker/id6763723953) · $3.99 once · 2.4 MB · Apple Watch
 
 <br>
 
@@ -61,11 +61,11 @@ SwiftUI and Swift 6 for smooth, battery-friendly performance. watchOS 26.2+.
 ## Links
 
 - App Store · [Download Pacer ($3.99)](https://apps.apple.com/us/app/pacer-hourly-step-tracker/id6763723953)
-- Website · [pacer.vercel.app](https://pacer.vercel.app)
+- Website · [pacer-hourly-tracker-app.vercel.app](https://pacer-hourly-tracker-app.vercel.app)
 - Support & feedback · [Submit via form](https://docs.google.com/forms/d/e/1FAIpQLSdJWot12HMkp8ph5c-OiZB_UNNETmSg9cYUBSHUJBLnSMhUaQ/viewform?usp=sharing&ouid=115099249155637653195)
 
 ---
 
-This repository is the source for [pacer.vercel.app](https://pacer.vercel.app). The app's source code is closed source.
+This repository is the source for [pacer-hourly-tracker-app.vercel.app](https://pacer-hourly-tracker-app.vercel.app). The app's source code is closed source.
 
 © 2026 Aditya Gupta. Content licensed under [MIT](LICENSE).
