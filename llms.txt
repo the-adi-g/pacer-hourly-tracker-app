@@ -10,7 +10,7 @@
 - Developer: Aditya Gupta (solo)
 - App Store: https://apps.apple.com/us/app/pacer-hourly-step-tracker/id6763723953
 - Website: https://pacer.vercel.app
-- Source: https://github.com/adityagupta-eng/pacer-website
+- Source: https://github.com/the-adi-g/pacer-hourly-tracker-app
 
 ## What you get
 - A live ahead/behind number on your wrist — "+420" or "-180", not a percentage.
