@@ -1,0 +1,361 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="color-scheme" content="dark">
+  <meta name="theme-color" content="#000000">
+
+  <title>Pacer: Hourly Step Tracker for Apple Watch</title>
+  <meta name="description" content="Most step counters tell you you're behind at 10pm. Pacer tells you hourly by spreading your daily goal across your active hours. See if you're on track, right now.">
+  <meta name="keywords" content="apple watch step tracker, hourly step tracker, step pace, watchos step app, complication, ahead behind steps, no subscription, privacy, walking, fitness, pedometer, activity tracker">
+  <meta name="author" content="Aditya Gupta">
+  <link rel="canonical" href="https://pacer.vercel.app/">
+
+  <!-- Safari Smart App Banner -->
+  <meta name="apple-itunes-app" content="app-id=6763723953">
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Pacer: Hourly Step Tracker">
+  <meta property="og:description" content="Most step counters tell you you're behind at 10pm. Pacer tells you at 10am.">
+  <meta property="og:url" content="https://pacer.vercel.app/">
+  <meta property="og:image" content="https://pacer.vercel.app/assets/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+
+  <!-- Twitter -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Pacer: Hourly Step Tracker">
+  <meta name="twitter:description" content="Most step counters tell you you're behind at 10pm. Pacer tells you at 10am.">
+  <meta name="twitter:image" content="https://pacer.vercel.app/assets/og-image.png">
+
+  <!-- Icons -->
+  <link rel="icon" type="image/svg+xml" href="/assets/favicon.svg">
+  <link rel="apple-touch-icon" sizes="180x180" href="/assets/apple-touch-icon.png">
+
+  <!-- Fonts: Instrument Serif (display) + Geist (body) + Geist Mono (mono) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Geist:wght@300;400;500;700&family=Geist+Mono:wght@400;500&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="/style.css">
+
+  <!-- Structured data: SoftwareApplication -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "SoftwareApplication",
+    "name": "Pacer: Hourly Step Tracker",
+    "applicationCategory": "HealthApplication",
+    "operatingSystem": "watchOS 26.2",
+    "description": "Most step counters tell you you're behind at 10pm. Pacer tells you hourly by spreading your daily goal across your active hours. See if you're on track, right now.",
+    "url": "https://pacer.vercel.app/",
+    "downloadUrl": "https://apps.apple.com/us/app/pacer-hourly-step-tracker/id6763723953",
+    "softwareVersion": "1.0",
+    "fileSize": "2.4 MB",
+    "author": {
+      "@type": "Person",
+      "name": "Aditya Gupta"
+    },
+    "offers": {
+      "@type": "Offer",
+      "price": "3.99",
+      "priceCurrency": "USD"
+    }
+  }
+  </script>
+
+  <!-- Structured data: FAQPage -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "What is Pacer?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Pacer is a watchOS-only step tracker that shows whether you're ahead or behind your daily step goal in real time, not at end of day. It spreads your goal across your active hours and surfaces a live ahead/behind number on a watch-face complication."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "How is Pacer different from Apple's Activity Rings?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Apple's Activity Rings show your step total at end of day. Pacer shows whether you are ahead or behind your goal right now, mid-day, so you can correct course while there is still time."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Does Pacer collect any data?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "No. Pacer collects nothing. HealthKit step counts stay on your watch — no servers, no accounts, no analytics, no third-party SDKs."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "How much does Pacer cost?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Pacer is $3.99 once on the App Store. No subscription, no in-app purchases, no ads."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "What devices support Pacer?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Pacer runs on Apple Watch with watchOS 26.2 or later. It is watch-only — there is no iPhone companion app."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Is Pacer open source?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "The app itself is closed source. This marketing website is open source on GitHub."
+        }
+      }
+    ]
+  }
+  </script>
+</head>
+<body>
+
+<!-- Sticky install pill, fades in after hero -->
+<a class="sticky-install" id="stickyInstall" href="https://apps.apple.com/us/app/pacer-hourly-step-tracker/id6763723953" target="_blank" rel="noopener" aria-label="Get Pacer on the App Store">
+  <span class="dot"></span>
+  <span>INSTALL · $3.99</span>
+</a>
+
+<!-- ============ HERO ============ -->
+<header class="hero">
+  <div class="hero-inner">
+    <div class="hero-eyebrow">
+      <span>PACER</span>
+      <span class="sep">·</span>
+      <span>APPLE WATCH</span>
+      <span class="sep">·</span>
+      <span>$3.99 ONCE</span>
+    </div>
+
+    <div class="hero-grid">
+      <div class="hero-copy">
+        <h1 class="hero-headline">
+          <span class="line line-1" data-reveal>Most step counters tell you you&rsquo;re behind at <em>10pm.</em></span>
+          <span class="hairline" data-reveal></span>
+          <span class="line line-2" data-reveal>Pacer tells you at <em>10am.</em></span>
+        </h1>
+
+        <p class="hero-sub" data-reveal>
+          Spreads your daily goal across your active hours.<br>
+          See if you&rsquo;re on track, <span class="hl">right now</span>.
+        </p>
+
+        <div class="cta-row" data-reveal>
+          <a class="cta-primary" href="https://apps.apple.com/us/app/pacer-hourly-step-tracker/id6763723953" target="_blank" rel="noopener">
+            <span class="cta-glyph">▶</span>
+            <span>Get on the App Store</span>
+          </a>
+          <span class="cta-note">$3.99 once · no subscription · 2.4 MB</span>
+        </div>
+      </div>
+
+      <figure class="hero-watch" data-reveal>
+        <img src="/assets/screenshots/01-dashboard.png" alt="Pacer dashboard on Apple Watch showing live step count, pace bar, and a +420 ahead-of-pace number." width="368" height="448">
+        <figcaption>DASHBOARD · LIVE PACE</figcaption>
+      </figure>
+    </div>
+  </div>
+
+  <div class="hero-rule"></div>
+</header>
+
+
+<!-- ============ THE PROBLEM ============ -->
+<section class="band band-problem">
+  <div class="band-inner">
+    <p class="editorial big">
+      A 10,000-step goal isn&rsquo;t a midnight cliff.
+    </p>
+    <p class="editorial small">
+      By 3pm you can know if you&rsquo;re on track.
+    </p>
+  </div>
+</section>
+
+
+<!-- ============ WHAT YOU SEE — screenshots ============ -->
+<section class="band band-screens">
+  <div class="band-inner">
+    <h2 class="section-eyebrow">What you see</h2>
+    <div class="screens-grid">
+      <figure>
+        <img src="/assets/screenshots/01-dashboard.png" alt="Pacer dashboard showing current steps, target steps, and ahead-of-pace delta." loading="lazy">
+        <figcaption>DASHBOARD · LIVE PACE</figcaption>
+      </figure>
+      <figure>
+        <img src="/assets/screenshots/06-complication.png" alt="Apple Watch face with a Pacer complication showing live step delta." loading="lazy">
+        <figcaption>COMPLICATION · WATCH FACE</figcaption>
+      </figure>
+      <figure>
+        <img src="/assets/screenshots/04-active-hours.png" alt="Pacer active-hours settings screen with start and end time pickers." loading="lazy">
+        <figcaption>ACTIVE HOURS · YOUR SCHEDULE</figcaption>
+      </figure>
+    </div>
+  </div>
+</section>
+
+
+<!-- ============ WHAT YOU GET ============ -->
+<section class="band band-features">
+  <div class="band-inner two-col">
+    <header>
+      <h2 class="section-headline">What you get.</h2>
+    </header>
+    <ul class="bullets">
+      <li>A live ahead/behind number on your wrist &mdash; <em>&ldquo;+420&rdquo;</em> or <em>&ldquo;&minus;180&rdquo;</em>, not a percentage.</li>
+      <li>Three watch-face complications: <em>rectangular</em> (steps + delta + pace bar), <em>Pacer Steps</em> (circular), and <em>Pacer Delta</em> (circular).</li>
+      <li>Custom active hours. Active from 10am? Winding down by 6pm? Set it once.</li>
+      <li>Gentle behind-pace nudges if you slip off pace.</li>
+    </ul>
+  </div>
+</section>
+
+
+<!-- ============ THE FACTS — mono data block ============ -->
+<section class="band band-facts">
+  <div class="band-inner">
+    <h2 class="section-eyebrow">The facts</h2>
+    <pre class="facts">
+<span class="k">PRICE         </span> <span class="v">$3.99 once. No subscription. No IAP.</span>
+<span class="k">SIZE          </span> <span class="v">2.4 MB</span>
+<span class="k">PLATFORM      </span> <span class="v">Apple Watch · watchOS 26.2+</span>
+<span class="k">PRIVACY       </span> <span class="v">No accounts. No analytics. No networking.</span>
+<span class="k">COMPLICATIONS </span> <span class="v">3 kinds — rectangular + 2 circular</span>
+<span class="k">PACE FORMULA  </span> <span class="v formula">target = (goal / active_minutes) × elapsed</span></pre>
+  </div>
+</section>
+
+
+<!-- ============ HOW IT WORKS ============ -->
+<section class="band band-how">
+  <div class="band-inner two-col">
+    <header>
+      <h2 class="section-headline">How it works.</h2>
+    </header>
+    <div>
+      <p class="prose">
+        Set a daily goal and an active window (eg <span class="mono">9am–8pm</span>). Every minute Pacer computes your on-pace target &mdash; a moving line from <span class="mono">0</span> at your start time to your goal at your end time. The delta between your actual steps and that target is your dashboard, your complication, your nudge.
+      </p>
+    </div>
+  </div>
+</section>
+
+
+<!-- ============ PERFECT FOR ============ -->
+<section class="band band-perfect">
+  <div class="band-inner two-col">
+    <header>
+      <h2 class="section-headline">Perfect for.</h2>
+    </header>
+    <ul class="bullets">
+      <li>Walkers who want nudges, not alarms.</li>
+      <li>Shift workers with non-standard hours.</li>
+      <li>Anyone trying to get their steps in for the day, every day.</li>
+    </ul>
+  </div>
+</section>
+
+
+<!-- ============ FOUNDER NOTE ============ -->
+<section class="band band-founder">
+  <div class="band-inner two-col">
+    <header>
+      <h2 class="section-eyebrow">Why I built it</h2>
+    </header>
+    <div>
+      <p class="prose">
+        <em class="pull">I kept blowing past 7pm at 4,000 steps without realizing.</em>
+        Activity Rings showed me the damage at midnight, by which point dinner was over and the rings stayed broken. I wanted something that told me at 2pm <em>&ldquo;you&rsquo;re behind by 800 steps right now&rdquo;</em> &mdash; early enough that a 15-minute walk could fix it. So I built Pacer. It&rsquo;s closed source, paid once, with no analytics on you. You can <a href="https://apps.apple.com/us/app/pacer-hourly-step-tracker/id6763723953" target="_blank" rel="noopener">get it on the App Store</a>.
+      </p>
+      <p class="signature">&mdash; Aditya Gupta, solo dev</p>
+    </div>
+  </div>
+</section>
+
+
+<!-- ============ FAQ ============ -->
+<section class="band band-faq" id="faq">
+  <div class="band-inner">
+    <h2 class="section-headline center">Questions.</h2>
+
+    <div class="faq-list">
+      <article class="faq-item">
+        <h3>What is Pacer?</h3>
+        <p>Pacer is a watchOS-only step tracker that shows whether you&rsquo;re ahead or behind your daily step goal in real time, not at end of day. It spreads your goal across your active hours and surfaces a live ahead/behind number on a watch-face complication.</p>
+      </article>
+      <article class="faq-item">
+        <h3>How is Pacer different from Apple&rsquo;s Activity Rings?</h3>
+        <p>Activity Rings show your step total at end of day. Pacer shows whether you are ahead or behind your goal right now, mid-day, so you can correct course while there is still time.</p>
+      </article>
+      <article class="faq-item">
+        <h3>Does Pacer collect any data?</h3>
+        <p>No. Pacer collects nothing. HealthKit step counts stay on your watch &mdash; no servers, no accounts, no analytics, no third-party SDKs.</p>
+      </article>
+      <article class="faq-item">
+        <h3>How much does Pacer cost?</h3>
+        <p>Pacer is <a href="https://apps.apple.com/us/app/pacer-hourly-step-tracker/id6763723953" target="_blank" rel="noopener">$3.99 once on the App Store</a>. No subscription, no in-app purchases, no ads.</p>
+      </article>
+      <article class="faq-item">
+        <h3>What devices support Pacer?</h3>
+        <p>Pacer runs on Apple Watch with watchOS 26.2 or later. It is watch-only &mdash; there is no iPhone companion app.</p>
+      </article>
+      <article class="faq-item">
+        <h3>Is Pacer open source?</h3>
+        <p>The app itself is closed source. This marketing site is <a href="https://github.com/adityagupta-eng/pacer-website" target="_blank" rel="noopener">open source on GitHub</a>.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+
+<!-- ============ FINAL CTA ============ -->
+<section class="band band-final">
+  <div class="band-inner center">
+    <h2 class="finale">Stop checking at 10pm.</h2>
+    <a class="cta-primary cta-large" href="https://apps.apple.com/us/app/pacer-hourly-step-tracker/id6763723953" target="_blank" rel="noopener">
+      <span class="cta-glyph">▶</span>
+      <span>Get on the App Store</span>
+    </a>
+    <p class="cta-note big-note">$3.99 once · no subscription · 2.4 MB</p>
+  </div>
+</section>
+
+
+<!-- ============ FOOTER ============ -->
+<footer class="footer">
+  <div class="hero-rule footer-rule"></div>
+  <div class="footer-inner">
+    <div class="footer-col">
+      <span class="wordmark">Pacer</span>
+      <span class="copy">&copy; 2026 Aditya Gupta</span>
+    </div>
+    <nav class="footer-col footer-links">
+      <a href="https://apps.apple.com/us/app/pacer-hourly-step-tracker/id6763723953" target="_blank" rel="noopener">App Store</a>
+      <a href="https://github.com/adityagupta-eng/pacer-website" target="_blank" rel="noopener">GitHub</a>
+      <a href="/llms.txt">llms.txt</a>
+    </nav>
+    <div class="footer-col footer-contact">
+      <a href="https://docs.google.com/forms/d/e/1FAIpQLSdJWot12HMkp8ph5c-OiZB_UNNETmSg9cYUBSHUJBLnSMhUaQ/viewform?usp=sharing&ouid=115099249155637653195" target="_blank" rel="noopener">Support &amp; Feedback</a>
+    </div>
+  </div>
+</footer>
+
+<script src="/script.js" defer></script>
+</body>
+</html>
